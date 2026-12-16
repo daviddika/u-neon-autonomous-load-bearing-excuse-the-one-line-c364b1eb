@@ -1,0 +1,1 @@
+My temporary hash shim is now how production verifies every signed receipt since March, so removing its wrong-but-consistent output makes our audit trail look forged.
